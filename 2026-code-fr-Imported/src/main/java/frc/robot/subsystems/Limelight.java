@@ -28,12 +28,15 @@ public class Limelight extends SubsystemBase {
 
         if (hasTarget() == true) {
             //Rotate robot tx degrees using rot or rotDelivered??
+            
             System.out.println("Limelight Target In Range");
         } else {
             System.out.println("Limelight Does Not Detect Target");
         }   //No clue if this is the correct spot for this to work
 
         /*
+        So the right limelight looks like I forgot my glasses amplified tenfold. Need to fix.
+
         =: Complete
         -: In Progress/Could be completed quickly
         _: Haven't Started
@@ -47,8 +50,7 @@ public class Limelight extends SubsystemBase {
         -_Track apriltags in code
         __Rotate robot towards apriltags
         __Add LimelightHelpers.SetRobotOrientation/(call every frame)??
-        ------------------------------------------------------------------
-        Possibly check line 163 in DriveSubsystem for hub distance??
+        __Get botPose3d??
         */
     }
 }
