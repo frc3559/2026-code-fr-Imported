@@ -27,6 +27,7 @@ public class Limelight extends SubsystemBase {
     public void moveToTag() {
         double botpose[] = table.getEntry("botpose_orb_wpiblue").getDoubleArray(new double[6]);
         double tx = getTx();
+        //double ty = getTy();          will be needed
         boolean tv = hasTarget();
 
         if (hasTarget() == true) {
@@ -44,8 +45,6 @@ public class Limelight extends SubsystemBase {
         }   //No clue if this is the correct spot for this to work
 
         /*
-        So the right limelight looks like I forgot my glasses amplified tenfold. Need to fix.
-
         =: Complete
         -: In Progress/Could be completed quickly
         _: Haven't Started
